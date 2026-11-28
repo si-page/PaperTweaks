@@ -9,7 +9,7 @@ plugins {
 }
 
 group = "me.machinemaker"
-version = "0.7.5"
+version = "0.7.5+wizardfarm.1"
 description = "A replacement for the VanillaTweaks datapack"
 
 repositories {
