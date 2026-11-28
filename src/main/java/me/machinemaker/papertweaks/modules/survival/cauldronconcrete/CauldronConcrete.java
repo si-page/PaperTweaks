@@ -34,7 +34,7 @@ import static java.util.Objects.requireNonNull;
 public class CauldronConcrete extends ModuleBase {
 
     static Material toConcreteFromPowder(final Material concretePowder) {
-        if (!Tag.CONCRETE_POWDER.isTagged(concretePowder)) {
+        if (!Tag.CONCRETE_POWDERS.isTagged(concretePowder)) {
             throw new IllegalArgumentException(concretePowder + " is not a concrete powder");
         }
 
